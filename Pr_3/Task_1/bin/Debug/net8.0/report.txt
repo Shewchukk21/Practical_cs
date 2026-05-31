@@ -1,0 +1,6 @@
+=== Text Analysis Report ===
+File: story.txt
+Lines:      3
+Words:      14
+Characters: 71
+Generated:  31.05.2026 21:27:39

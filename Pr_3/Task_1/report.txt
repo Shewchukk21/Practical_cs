@@ -1,0 +1,6 @@
+=== Text Analysis Report ===
+File: C:\Users\roman\source\repos\Practical_3\Task_1\story.txt
+Lines:      3
+Words:      3
+Characters: 17
+Generated:  31.05.2026 21:30:57
