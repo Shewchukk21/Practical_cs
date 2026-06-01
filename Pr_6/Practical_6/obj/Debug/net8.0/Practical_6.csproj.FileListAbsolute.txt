@@ -1,0 +1,15 @@
+C:\Users\roman\source\repos\Practical_6\Practical_6\bin\Debug\net8.0\Practical_6.exe
+C:\Users\roman\source\repos\Practical_6\Practical_6\bin\Debug\net8.0\Practical_6.deps.json
+C:\Users\roman\source\repos\Practical_6\Practical_6\bin\Debug\net8.0\Practical_6.runtimeconfig.json
+C:\Users\roman\source\repos\Practical_6\Practical_6\bin\Debug\net8.0\Practical_6.dll
+C:\Users\roman\source\repos\Practical_6\Practical_6\bin\Debug\net8.0\Practical_6.pdb
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.AssemblyInfoInputs.cache
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.AssemblyInfo.cs
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.csproj.CoreCompileInputs.cache
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.sourcelink.json
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.dll
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\refint\Practical_6.dll
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.pdb
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\Practical_6.genruntimeconfig.cache
+C:\Users\roman\source\repos\Practical_6\Practical_6\obj\Debug\net8.0\ref\Practical_6.dll
